@@ -1,6 +1,6 @@
 @font-face {
-    font-family: norse;
-    src: url(./Norse.otf);
+    font-family: Norse;
+    src: url("./Norse.otf");
 }
 
 * {
@@ -10,18 +10,179 @@
 }
 
 body {
-    display: flex;
+    font-family: Cambria, Georgia, serif;
 }
 
 
+.container {
+    display: flex;
+    min-height: 100vh;
+}
 
-.left {
-    background-image: url(./leaf.png.jpg);
+.sidebar {
+    flex: 0 0 35%;
     height: 100vh;
+    background-image: url("./leaf.png.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 120px 0px 15px;
+}
+
+.logo {
     width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.logo img {
+    height: 100px;
+    width: auto;
+}
+
+.logo h1 {
+    font-family: Norse, sans-serif;
+    font-size: 5rem;
+}
+
+.photo-credit {
+    font-size: 0.85rem;
+}
+
+.photo-credit a {
     color: white;
 }
 
-.left h1 {
-    font-family: norse; 
+.content {
+    flex: 1;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.intro {
+    background-color: #f8f8f8;
+    padding: 20px 45px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.intro p:first-child {
+    max-width: 600px;
+}
+
+.form-section {
+    padding: 20px 45px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    z-index: 1;
+}
+
+.form-section h2 {
+    font-size: 1.3rem;
+    margin-bottom: 14px;
+}
+
+.signup-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 40px;
+    max-width: 750px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 calc(50% - 20px);
+    min-width: 0;
+    gap: 4px;
+}
+
+.form-group label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #596d48;
+    box-shadow: 0 0 4px rgba(89, 109, 72, 0.4);
+}
+
+.form-group input:invalid:not(:placeholder-shown) {
+    border-color: #c0392b;
+}
+
+.form-group input:focus {
+    outline: none;
+    border: 1px solid #4d7cff;
+    box-shadow: 0 0 4px rgba(77, 124, 255, 0.4);
+}
+
+.form-group input:valid:not(:placeholder-shown) {
+    border-color: #596d48;
+}
+
+.error-message {
+    color: #c0392b;
+    font-size: 0.75rem;
+    min-height: 1em;
+}
+
+.right-bottom {
+    background-color: #f8f8f8;
+    width: 100%;
+    padding: 20px 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 1rem;
+}
+
+.right-bottom button {
+    width: 180px;
+    padding: 10px 20px;
+    background-color: #596d48;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.right-bottom button:hover {
+    background-color: #435437;
+}
+
+.right-bottom a {
+    color: #596d48;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.right-bottom a:hover {
+    text-decoration: underline;
 }

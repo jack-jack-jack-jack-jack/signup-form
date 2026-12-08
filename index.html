@@ -5,20 +5,118 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sign-up Form</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    
-    <div class="left">
-        <div>
-            <img src="./odin-lined.png" alt="an image of the odin project logo" style="height: 50px;">
-            <h1>ODIN</h1>
-        </div>
-        <div>
-            <p>Photo by <a href="#">Halie West</a> on <a href="#">Unsplash</a></p>
-        </div>
-    </div>
-    
-    <div class="right"></div>
 
+    <main class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                <img src="./odin-lined.png" alt="Odin Project logo">
+                <h1>ODIN</h1>
+            </div>
+            <p class="photo-credit">
+                Photo by <a href="#">Halie West</a> on <a href="#">Unsplash</a>
+            </p>
+        </aside>
+        <section class="content">
+            <header class="intro">
+                <p>
+                    This is not a real online service! You need something
+                    like this in your life to help you realise your deepest dreams.
+                </p>
+                <p>
+                    Sign up <em>now</em> to get started.
+                </p>
+                <p>
+                    You <em>know</em> you want to.
+                </p>
+            </header>
+            <section class="form-section">
+                <h2>Let's do this!</h2>
+                <form class="signup-form" id="signup-form">
+                    <div class="form-group">
+                        <label for="first-name">First Name</label>
+                        <input
+                            type="text"
+                            id="first-name"
+                            name="first-name"
+                            placeholder="Thor"
+                            autocomplete="given-name"
+                            minlength="2"
+                            required
+                        >
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">Last Name</label>
+                        <input
+                            type="text"
+                            id="last-name"
+                            name="last-name"
+                            placeholder="Odinson"
+                            autocomplete="family-name"
+                            minlength="2"
+                            required
+                        >
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="thor@example.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="01234 567890"
+                            autocomplete="tel"
+                            pattern="[0-9+\s()-]{10,}"
+                            required
+                        >
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+                    </div>
+                    <div class="form-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            name="confirm-password"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+                        <span class="error-message" id="password-error"></span>
+                    </div>
+                </form>
+            </section>
+            <footer class="right-bottom">
+                <button type="submit" form="signup-form">
+                    Create Account
+                </button>
+                <p>
+                    Already have an account?
+                    <a href="#">Log in</a>
+                </p>
+            </footer>
+        </section>
+    </main>
 </body>
 </html>
